@@ -1,0 +1,1 @@
+# qanow26-AHulkovskyi
